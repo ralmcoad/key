@@ -17,7 +17,7 @@
     .sheet{width:210mm!important;height:297mm!important;margin:0!important;box-shadow:none!important;}
     .sheet>.page{transform:none!important;position:relative!important;top:0!important;left:0!important;break-after:auto!important;}
     .section:target{outline:none!important;}
-    .page .text-mask{pointer-events:none!important;background:#9b9b9b!important;outline:none!important;print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important;}
+    .page .text-mask{pointer-events:none!important;background:var(--mask-fill,#9b9b9b)!important;outline:none!important;print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important;}
   `;
   function updateMode(){
     modeButton.textContent=enabled?'가리기 켜짐':'가리기 꺼짐';
@@ -46,6 +46,7 @@
     const sections=[...page.querySelectorAll('.section')],cache=new Map();
     for(const item of snapshots.get(slug)||[])for(const part of item.parts){
       const section=sections.find(s=>s.dataset.note===part.note&&s.querySelector('.section-title')?.textContent===part.title)
+        ||sections.find(s=>s.dataset.note===part.note&&s.textContent.includes(part.quote))
         ||sections.find(s=>s.querySelector('.section-title')?.textContent===part.title);
       if(!section)continue;
       if(!cache.has(section)){
@@ -68,8 +69,8 @@
         }
       }
       for(const rect of rects){
-        const mask=doc.createElement('span');mask.className='text-mask';mask.dataset.maskId=item.id;
-        mask.style.cssText=`left:${rect.left}px;top:${rect.top}px;width:${rect.width}px;height:${rect.height}px;`;layer.append(mask);
+        const mask=doc.createElement('span');mask.className='text-mask';mask.dataset.maskId=item.id;mask.dataset.color=item.color==='red'?'red':'gray';
+        mask.style.cssText=`--mask-fill:${item.color==='red'?'#d85c5c':'#9b9b9b'};left:${rect.left}px;top:${rect.top}px;width:${rect.width}px;height:${rect.height}px;`;layer.append(mask);
       }
     }
   }

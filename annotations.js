@@ -25,11 +25,12 @@
     next.splice(Math.min(action.index,next.length),0,action.item);
     return next;
   }
+  const maskColor=item=>item?.color==='red'?'red':'gray';
   function trimBounds(text) {
     const start=text.length-text.trimStart().length;
     return {start,end:Math.max(start,text.trimEnd().length)};
   }
-  if(typeof module==='object' && module.exports) module.exports={locate,change,trimBounds};
+  if(typeof module==='object' && module.exports) module.exports={locate,change,trimBounds,maskColor};
   if(typeof document==='undefined') return;
 
   const pages=[...document.querySelectorAll('.page')];
@@ -37,7 +38,8 @@
   if(!pages.length || !toolbar) return;
   const legacyKey='key-reader-masks:v1:'+location.pathname;
   const storageKey='key-reader-mask-history:v2:'+location.pathname;
-  const modeKey='key-reader-mask-mode:v1';
+  const modeKey='key-reader-mask-mode:v1',colorKey='key-reader-mask-color:v1';
+  let color='gray';
   let items=[],undo=[],redo=[],selected=null,enabled=true,saveFailed=false,shared=null,syncStatus='공유 내용 불러오는 중…';
   const validItem=item=>item && typeof item.id==='string' && Array.isArray(item.parts) && item.parts.length>0 && item.parts.every(p=>typeof p.note==='string' && typeof p.title==='string' && typeof p.quote==='string' && Number.isInteger(p.start) && p.start>=0);
   try {
@@ -49,13 +51,15 @@
       undo=history(saved.undo);redo=history(saved.redo);
     }
     enabled=localStorage.getItem(modeKey)!=='off';
+    color=maskColor({color:localStorage.getItem(colorKey)});
   } catch { saveFailed=true; }
 
   const controls=document.createElement('div');
   controls.className='annotation-controls';
-  controls.innerHTML='<div class="annotation-actions"><button type="button" id="mask-mode" aria-pressed="true" aria-keyshortcuts="F" title="가리기 켜기/끄기 (F). 켜면 가리개를 표시하고 드래그로 추가할 수 있습니다. 끄면 본문이 보이며 인쇄에도 그대로 반영됩니다.">가리기 켜짐</button><button type="button" id="mask-delete" disabled title="선택한 가리개 삭제 (Delete / Ctrl+X)">삭제</button><button type="button" id="mask-undo" disabled title="내 작업 되돌리기 (Ctrl+Z)">↶ 되돌리기</button><button type="button" id="mask-redo" disabled title="내 작업 다시 실행 (Ctrl+Shift+Z)">↷ 다시 실행</button></div><p class="annotation-help">함께 편집 · 드래그로 가리기 · Delete/Ctrl+X 삭제 · Ctrl+Z 되돌리기</p><span class="annotation-status" role="status" aria-live="polite"></span>';
+  controls.innerHTML='<div class="annotation-actions"><button type="button" id="mask-mode" aria-pressed="true" aria-keyshortcuts="F" title="가리기 켜기/끄기 (F). 켜면 가리개를 표시하고 드래그로 추가할 수 있습니다. 끄면 본문이 보이며 인쇄에도 그대로 반영됩니다.">가리기 켜짐</button><button type="button" id="mask-color-gray" class="mask-color-choice" data-color="gray" aria-label="회색 가리기" title="새 가리개 색상: 회색" aria-pressed="true">회색</button><button type="button" id="mask-color-red" class="mask-color-choice" data-color="red" aria-label="빨간색 가리기" title="새 가리개 색상: 빨강" aria-pressed="false">빨강</button><button type="button" id="mask-delete" disabled title="선택한 가리개 삭제 (Delete / Ctrl+X)">삭제</button><button type="button" id="mask-undo" disabled title="내 작업 되돌리기 (Ctrl+Z)">↶ 되돌리기</button><button type="button" id="mask-redo" disabled title="내 작업 다시 실행 (Ctrl+Shift+Z)">↷ 다시 실행</button></div><p class="annotation-help">함께 편집 · 드래그로 가리기 · Delete/Ctrl+X 삭제 · Ctrl+Z 되돌리기</p><span class="annotation-status" role="status" aria-live="polite"></span>';
   toolbar.append(controls);
   const mode=controls.querySelector('#mask-mode');
+  const colorButtons=[...controls.querySelectorAll('.mask-color-choice')];
   const remove=controls.querySelector('#mask-delete');
   const undoButton=controls.querySelector('#mask-undo');
   const redoButton=controls.querySelector('#mask-redo');
@@ -63,7 +67,7 @@
   const layers=new Map(pages.map(page=>{
     const layer=document.createElement('div');
     layer.className='mask-layer';
-    layer.setAttribute('aria-label','회색 가리개 주석');
+    layer.setAttribute('aria-label','가리개 주석');
     page.append(layer);
     return [page,layer];
   }));
@@ -71,6 +75,7 @@
   function updateControls() {
     mode.textContent=enabled?'가리기 켜짐':'가리기 꺼짐';
     mode.setAttribute('aria-pressed',String(enabled));
+    for(const button of colorButtons)button.setAttribute('aria-pressed',String(button.dataset.color===color));
     remove.disabled=!enabled || !selected;
     undoButton.disabled=!undo.length;redoButton.disabled=!redo.length;
     document.documentElement.classList.toggle('mask-mode-on',enabled);
@@ -120,6 +125,7 @@
   function sectionFor(part) {
     const sections=[...document.querySelectorAll('.section')];
     return sections.find(s=>s.dataset.note===part.note && s.querySelector('.section-title')?.textContent===part.title)
+      || sections.find(s=>s.dataset.note===part.note && s.textContent.includes(part.quote))
       || sections.find(s=>s.querySelector('.section-title')?.textContent===part.title);
   }
   function render() {
@@ -150,8 +156,8 @@
         }
         for(const rect of merged) {
           const button=document.createElement('button');
-          button.type='button';button.className='text-mask';button.dataset.maskId=item.id;
-          button.setAttribute('aria-label','가리개 '+(index+1)+' 선택');button.setAttribute('aria-pressed',String(item.id===selected));
+          button.type='button';button.className='text-mask';button.dataset.maskId=item.id;button.dataset.color=maskColor(item);
+          button.setAttribute('aria-label',(maskColor(item)==='red'?'빨간색':'회색')+' 가리개 '+(index+1)+' 선택');button.setAttribute('aria-pressed',String(item.id===selected));
           button.tabIndex=first?0:-1;first=false;
           button.style.cssText=`left:${rect.left}px;top:${rect.top}px;width:${rect.width}px;height:${rect.height}px;`;
           button.classList.toggle('is-selected',item.id===selected);
@@ -204,7 +210,7 @@
       parts.push({note:section.dataset.note||'',title:section.querySelector('.section-title')?.textContent||'',start,quote,prefix:text.slice(Math.max(0,start-32),start),suffix:text.slice(start+quote.length,start+quote.length+32)});
     }
     if(!parts.length)return;
-    const item={id:crypto.randomUUID(),parts};
+    const item={id:crypto.randomUUID(),color,parts};
     selection.removeAllRanges();apply({type:'add',item,index:items.length});select(item.id);
   }
   let dragStarted=false;
@@ -237,6 +243,11 @@
   mode.addEventListener('click',()=>{
     enabled=!enabled;select(null);window.getSelection()?.removeAllRanges();
     try{localStorage.setItem(modeKey,enabled?'on':'off');}catch{saveFailed=true;}
+    updateControls();
+  });
+  for(const button of colorButtons)button.addEventListener('click',()=>{
+    color=button.dataset.color;
+    try{localStorage.setItem(colorKey,color);}catch{saveFailed=true;}
     updateControls();
   });
   remove.addEventListener('click',deleteSelected);

@@ -59,7 +59,7 @@ html:not(.mask-mode-on) .page .mask-layer{display:none!important}
   .reader-ui.is-collapsed .subject-nav,.reader-ui.is-collapsed .reader-controls,.reader-ui.is-collapsed .annotation-controls{display:none!important}
   .reader-ui.is-collapsed .reader-title{grid-column:2/4}
 }
-@media screen and (min-width:1000px){
+@media screen and (min-width:1200px){
   body>.reader-ui{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:18px}
   .reader-top{grid-column:1/-1;width:100%}
   .reader-controls{grid-column:1;grid-row:2;width:100%;margin:0}
@@ -70,7 +70,7 @@ html:not(.mask-mode-on) .page .mask-layer{display:none!important}
   .reader-title{grid-column:2/4}
   .reader-top .subject-nav{grid-column:1/-1;grid-row:2}
 }
-@media screen and (max-width:999px){
+@media screen and (max-width:1199px){
   .reader-top{padding-top:4px}
   .reader-controls{gap:8px;padding-bottom:3px}
   .annotation-controls{padding-top:0}
@@ -103,3 +103,12 @@ html:not(.mask-mode-on) .page .mask-layer{display:none!important}
   .reader-top .subject-nav{grid-row:3}
   .reader-top button{font-size:11px!important}
 }
+
+/* Color belongs to each shared mask; legacy records remain gray. */
+.page .text-mask[data-color=red]{background:#d85c5c!important}
+.page .text-mask[data-color=red]:hover,.page .text-mask[data-color=red].is-selected{background:#c94c4c!important}
+.reader-ui .mask-color-choice::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:#9b9b9b;margin-right:4px;vertical-align:0}
+.reader-ui .mask-color-choice[data-color=red]::before{background:#d85c5c}
+.reader-ui .mask-color-choice[aria-pressed=true]{font-weight:700;border-color:#65785e!important;background:#e9eee4!important}
+.reader-ui .mask-color-choice[data-color=red][aria-pressed=true]{border-color:#c94c4c!important;background:#fff0f0!important;color:#9e3030!important}
+@media print{.page .text-mask[data-color=red],.page .text-mask[data-color=red]:hover,.page .text-mask[data-color=red].is-selected{background:#d85c5c!important}}
