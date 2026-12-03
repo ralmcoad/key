@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "d584e3c148b9f30283e0af88ff116abfc88ba1d5403874d5580861722a8706be",
+  "release": "b0f2b85af25c55c82447a88baca46dd2dd5b731d79629b5d769ca19147eaa3b2",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -26,6 +26,10 @@
       "sha256": "056a1d2ef98769679d3bca953ea1d4e46d92bbf9f4bf3f63cba2023fae2f97e8",
       "bytes": 37420
     },
+    "assets/fonts/hcr-batang-1a79ee5f2912.woff2": {
+      "sha256": "1a79ee5f291276b8ed3c56b816e17f30f9c4ecebcbf41e948bf24331ad909b84",
+      "bytes": 27096
+    },
     "assets/fonts/hcr-batang-40e1e7e8bfc7.woff2": {
       "sha256": "40e1e7e8bfc7e0a2dfaacda7787d2c10d8af5409c3e9b391891d2e9e06c2be6a",
       "bytes": 28288
@@ -33,10 +37,6 @@
     "assets/fonts/hcr-batang-46a2c224bedf.woff2": {
       "sha256": "46a2c224bedf746d048157ff3f1d2f960f7cba22f5ad5508145a6708544ee9cb",
       "bytes": 45400
-    },
-    "assets/fonts/hcr-batang-4fe398b03911.woff2": {
-      "sha256": "4fe398b03911e934de26535a9d1e6ae8a972e4588d37f8d2251befc8012321ae",
-      "bytes": 25888
     },
     "assets/fonts/hcr-batang-6101dffccc05.woff2": {
       "sha256": "6101dffccc052b7c84a8f750dfc8ab914d46457ab47dab904162474a435a3691",
@@ -98,9 +98,9 @@
       "sha256": "9bc82f7ccd90d12c54abdcd1d925ba65d53084416c933d3596849075fb62d77e",
       "bytes": 34992
     },
-    "assets/fonts/hcr-batang-bold-a2955bdbed40.woff2": {
-      "sha256": "a2955bdbed40c089818af13ab08b417ee3355f1d3ac8bcbcaaf6ffc71056ac35",
-      "bytes": 24280
+    "assets/fonts/hcr-batang-bold-bb589a58ef8b.woff2": {
+      "sha256": "bb589a58ef8b08201679d41521fc563404a54f35423716fb18193d0ce168a631",
+      "bytes": 25576
     },
     "assets/fonts/hcr-batang-bold-c71545bf3144.woff2": {
       "sha256": "c71545bf314425d2247f6bafe1230fc25362f80ef0286eb2d9062f34b435b3b3",
@@ -1254,6 +1254,10 @@
       "sha256": "ce65a8f9fa6d1d3c6e141892fb4ec651b62a4837fabc2547eeba496615f35ffa",
       "bytes": 1880046
     },
+    "assets/images/ce74869f5d79e6f9bec0.png": {
+      "sha256": "ce74869f5d79e6f9bec0bcdd711b440e23eef041cc254ae366d5fe0e73a1dab2",
+      "bytes": 1152021
+    },
     "assets/images/ce796204720e5056461c.png": {
       "sha256": "ce796204720e5056461cd1253e1fc4dcab7abf1c7d940fa245f950220ee59bcf",
       "bytes": 404730
@@ -1631,20 +1635,20 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "4924811c9719d515fa9ecedb6091c446248d2d9f6e0ea34eceea13517daac7b9",
-      "bytes": 13289
+      "sha256": "3ed5003c39f1a8f089b5d77b8d8a6eed21d3b09d1d0a74530bc6c774eec865a1",
+      "bytes": 13311
     },
     "favicon.svg": {
       "sha256": "4ed4656c4b514036fafb7bd9d174ff9da6b9edc0490a29fe571a0045ef3122a3",
       "bytes": 331
     },
     "index.html": {
-      "sha256": "f9c2fc3a08bed1b26bb2d2ec9f965d9c88c5a6c9216dc9e1bb16137d35be971f",
+      "sha256": "75339251f1ccdc972fcc7b4102c93f2a48c34705a54d747b9c25f8f712569f28",
       "bytes": 5722
     },
     "key-messages-internal-medicine-2.zip": {
-      "sha256": "c08b028f00c3139e639496c4654653eeb9a3506726cbe8a71d074446945ff277",
-      "bytes": 61587731
+      "sha256": "f6b430c318711a8cf01d9ccce9db64dcce5bc692c05ad617d29097d066a64b43",
+      "bytes": 62595628
     },
     "key-messages-internal-medicine.zip": {
       "sha256": "f4e77a2150b948ee6a4bc1b2967e0a8bc4e03565ce45c5a68f53cfff9af51123",
@@ -1711,8 +1715,8 @@
       "bytes": 38915707
     },
     "pdfs/rheumatology.pdf": {
-      "sha256": "7f0594d2cbde235b66aee562644bfd3fa641ce99f9e293497306e190ba9ffd43",
-      "bytes": 3519671
+      "sha256": "f880d30b13874bd9efdb8a8485fd467c390ece9e252cf83cd31d4d25855780c5",
+      "bytes": 4533371
     },
     "pdfs/surgery-trauma.pdf": {
       "sha256": "a461bcc6df94430bae87cbc28725650f3047c5a20dab2f3b1ddd7ccb8f7326d7",
@@ -1774,16 +1778,16 @@
       "sha256": "f1919808c752227bed93d2073bba4afa320efd1d0638ac39857949daed3c1336",
       "bytes": 291579
     },
-    "previews/rheumatology-20261203.png": {
-      "sha256": "4741a2da8134b2a83035c5ac5f39a585e0929bde9b8fc07ea4666656178f016b",
-      "bytes": 194174
+    "previews/rheumatology-sync-20261203.png": {
+      "sha256": "03579f4f636513ee79d91383b7332a25060f33c6c3a1b01ff988cf8d8e35cae9",
+      "bytes": 229289
     },
     "previews/surgery-trauma-20261203.png": {
       "sha256": "8bbe211ff27d81b9af493138abc1d19415b8fb485b60c0805fa6e2c235c7e2d2",
       "bytes": 224937
     },
     "print/index.html": {
-      "sha256": "d593d639e88a6253126504a728251902cd5fa9dae7c41977773fdabc21111f20",
+      "sha256": "cc2295f6d37917a07ec8ec1da34534c4f37894459897593895f5b902f98962e3",
       "bytes": 1486
     },
     "print/print.css": {
@@ -1851,8 +1855,8 @@
       "bytes": 135568
     },
     "read/rheumatology.html": {
-      "sha256": "1cd276691a51518ebccdd5f06b440133ff3d09776832bcb42d233150fbe98743",
-      "bytes": 15845
+      "sha256": "804258b4b73daf20912941cb04888a3907eef2de6b34bafbc37dca4c56bf0908",
+      "bytes": 16718
     },
     "read/surgery-trauma.html": {
       "sha256": "484a7fd0e540283c154516136bba547b1e3523461e707d593e7de35cc98104f2",
@@ -1871,8 +1875,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "cf0f79fcf266ad7192a33e5c16d9d42e39eeadf49df24a3f431ff217d980621f",
-      "bytes": 295119
+      "sha256": "3a0128bbf1fd53281accd3c74598fbbeb0c351c0ebcf8c2cce07537fe064e5fb",
+      "bytes": 295618
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
@@ -1895,15 +1899,15 @@
       "bytes": 2040
     },
     "typing/corpus.json": {
-      "sha256": "726289f8cbfac6d78073647e4f12d5b08f0ffb86768810d8a39525f5dd7c879c",
-      "bytes": 247656
+      "sha256": "c83cc351615f1698e5738950a7f44d52f0330a56526f5a24a3b10a1831d85f66",
+      "bytes": 248014
     },
     "typing/fonts.css": {
-      "sha256": "790817a4980192a4451a13b1d339d4effb9670856ebf7762b1a980a266dddfcf",
+      "sha256": "37b09fd3a92d0e02cfa84aa551501aa933c55174e8737a9203e883a78e866bb7",
       "bytes": 2441
     },
     "typing/index.html": {
-      "sha256": "c9deb4881366295c59a1db42d1b6cbf8431d6a5189c388651b977de59635aa0b",
+      "sha256": "2053a1ea378fea31d85553ad20f9fbf6d2fcf4b095b74a2e5d687973093f26a2",
       "bytes": 7089
     },
     "typing/typing.css": {
@@ -1911,7 +1915,7 @@
       "bytes": 9133
     },
     "typing/typing.js": {
-      "sha256": "5f3a304a7857571633fe7cbdf715c192a58c99a4d18c701e07f067f5f0ba33e2",
+      "sha256": "1155fe7d3813d3d9fbacf0f02aa83691bde48be2e59b16f4c00d6d9918af9ece",
       "bytes": 11349
     },
     "unlock.css": {
