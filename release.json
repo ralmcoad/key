@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "5dd20fca924b3a876d1a068a65a00eaa7280a3766a974086d4afd7e3a5cffdd0",
+  "release": "822bca60ecacd21f42a4d0af020f1a156db531cd01e5eaa34f951c86f4daae95",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1310,6 +1310,10 @@
       "sha256": "e3f85c8d044237a76c967dc8761c97fce220ebcf8bb1d78acf84fc6cacd55898",
       "bytes": 849683
     },
+    "assets/images/e42184b1e13ac9aff9ee.png": {
+      "sha256": "e42184b1e13ac9aff9ee28e8102e9b76705175d23542e28a8363cd601164fe0a",
+      "bytes": 31552
+    },
     "assets/images/e4c9c05d58a95151f12a.png": {
       "sha256": "e4c9c05d58a95151f12afd2f69e5cc563d7ac458244c1be43d6b78346f1b2131",
       "bytes": 122375
@@ -1571,15 +1575,15 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "14cd0a153293d4000ee0be3db416fb1082611f6b87728a682675d406cc4d5144",
-      "bytes": 13250
+      "sha256": "d33c6829d9ffa5f59527ddbfaf04db3b787e86f7b1a5e8c83e5e59606ef50629",
+      "bytes": 13262
     },
     "favicon.svg": {
       "sha256": "4ed4656c4b514036fafb7bd9d174ff9da6b9edc0490a29fe571a0045ef3122a3",
       "bytes": 331
     },
     "index.html": {
-      "sha256": "c611b98d84b764f2f42ee2d88daca640d5c6c61ec7b7620081db36651081f980",
+      "sha256": "b63349df4d8a47c328666fb06d5437d9cde0b159320f1ea25935fe6371e8dce1",
       "bytes": 5722
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1587,8 +1591,8 @@
       "bytes": 61587731
     },
     "key-messages-internal-medicine.zip": {
-      "sha256": "faa58544c2ada943014d12774b9c111634ab906df5000a80f528a1cf85726a04",
-      "bytes": 49437193
+      "sha256": "5ce98364455b41e7103dd44c89a53a736120c33d0a22c5fb97b9ddd43350167d",
+      "bytes": 49455670
     },
     "key-messages-surgery-obgyn.zip": {
       "sha256": "bb105b9c50e2600aab60047ce53c1bf10f7241826931d15474c14f497445a0d4",
@@ -1603,8 +1607,8 @@
       "bytes": 10179505
     },
     "pdfs/endocrine.pdf": {
-      "sha256": "70500a39aed3ea80a2be406c9e3710fe94c6c902559df23cdb7d4be5d6597c10",
-      "bytes": 6421561
+      "sha256": "fe4e941a5623b3178c98f555cd997cc6e97f681080a1508bbee142753e64909e",
+      "bytes": 6443001
     },
     "pdfs/gastrointestinal.pdf": {
       "sha256": "c20b30a4bbef98aa46e69f09763e44d416a8513ee45978a121b43c9b3b8912d2",
@@ -1666,9 +1670,9 @@
       "sha256": "cc4796d2e4cbe8d13d2f7056d5c0368ff44e0b7271379075d0f3216af1e40c6e",
       "bytes": 254069
     },
-    "previews/endocrine-20261203.png": {
-      "sha256": "2fec5537e74faee58aa83ae6e243d268d20685a4a760126fc0262840d0a87904",
-      "bytes": 285988
+    "previews/endocrine-20261203-three-pages.png": {
+      "sha256": "a11b838b1705684828a028ce5c9d881ff962c871dd36872d6003e880510bc5b6",
+      "bytes": 193707
     },
     "previews/gastrointestinal-20261203.png": {
       "sha256": "b0ab401413bc1d3e391f852d611c40736db5dc03ebc7d37c4856586d527403c5",
@@ -1723,7 +1727,7 @@
       "bytes": 224937
     },
     "print/index.html": {
-      "sha256": "cfb581314618cf8b5400e4dc2ca934388526fc3c858cc80dfb1a687760843a69",
+      "sha256": "1deaa22ac597443fe58cea914e1e118accd5ce008a23527cf5d9ab200d52c037",
       "bytes": 1486
     },
     "print/print.css": {
@@ -1743,8 +1747,8 @@
       "bytes": 71386
     },
     "read/endocrine.html": {
-      "sha256": "07471e27d5295a84ee647e04aef0222aeb5894416f3d0bd9a370cda90acdcbcc",
-      "bytes": 61205
+      "sha256": "f0f4589ec4335e27614e0740ca787c2b5f22b4784c44376d2e2cecaf6274eb35",
+      "bytes": 63060
     },
     "read/gastrointestinal.html": {
       "sha256": "7cf5a64bcb6113efc6ac2296aabdb8c759c8a8a6e69a235c2add6087e22236ea",
@@ -1811,7 +1815,7 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "de9c85e915515f3e6a413593b6e174fc97c8832d7f6fcbaeeb77eda127988d54",
+      "sha256": "da3bf38c19e7aa320e6b0877bb5e67c8843bc5e5b39927911c888d095b4193b0",
       "bytes": 294837
     },
     "search/search.css": {
@@ -1835,7 +1839,7 @@
       "bytes": 2040
     },
     "typing/corpus.json": {
-      "sha256": "bdb9639a856eda56d1d9fc209af0e4e7d7c10ae850df234e8a6476629e38537d",
+      "sha256": "b4ad71628aa7022e881628b7f7c6d7963081ca33fb249ce560a6554cec26369b",
       "bytes": 247683
     },
     "typing/fonts.css": {
@@ -1843,7 +1847,7 @@
       "bytes": 2441
     },
     "typing/index.html": {
-      "sha256": "b56840273f243e5d0b5c40add78937b7774d839b204ac55c63a4b7731f4dd029",
+      "sha256": "6068b3c1baa1f77a930744ffa764b94499e2cfab313ef3308a3970f1f37041c4",
       "bytes": 7089
     },
     "typing/typing.css": {
@@ -1851,7 +1855,7 @@
       "bytes": 9133
     },
     "typing/typing.js": {
-      "sha256": "61bdda2799c47a29e428a1fa272ad168d42c4eab823d95cb946074159bdb790e",
+      "sha256": "2816cbf095196fdafc108678761b2db9e2e3f3154829942e82f2dae596334dc7",
       "bytes": 11349
     },
     "unlock.css": {
