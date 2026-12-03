@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "3d44b5a8e02b04591cc6fa7b314c372da3c640e1a18e4ad2f91efc845eaf8275",
+  "release": "e770b3a88c1cff45c59ddc8192672d012a3ec95f9e99d8d3ea67d97ffc6ce551",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -509,6 +509,10 @@
     "assets/images/4a3ade73091e362b759c.png": {
       "sha256": "4a3ade73091e362b759cb2b126a67319375455a5a60e81b9f01400b9e436870b",
       "bytes": 726222
+    },
+    "assets/images/4a73e09ef2f3b3f9821f.png": {
+      "sha256": "4a73e09ef2f3b3f9821fb3b0d84bba447aa2adf1b7979ebdefd2c01f9bcd67cb",
+      "bytes": 258150
     },
     "assets/images/4aa3ea8391069fb46a5b.png": {
       "sha256": "4aa3ea8391069fb46a5b4286f4997711e2fe7a4da32f6026aa83c2f8f365ba88",
@@ -1587,7 +1591,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "3d3ba3c5912f236ac72708542473856e179837fc8333e41955f3d04bf11946fe",
+      "sha256": "7917e9c25b7c221303d115b5c1420142c44d640eec95ea3d0649adbe0d05a26e",
       "bytes": 13270
     },
     "favicon.svg": {
@@ -1595,7 +1599,7 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "6357d58c6cf02e5067b1adda1d9a0df89054d394fe9a8ad25109c3723737e330",
+      "sha256": "8352c0e269b999e5b51c5eab96cee86d08b6f6f215aa18e8332218cf176b4a93",
       "bytes": 5722
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1607,8 +1611,8 @@
       "bytes": 51190384
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "a4ec1b8503d1c94e568a5f6783cd1e466cafb6071101cee2badeeffaf428f44d",
-      "bytes": 82461168
+      "sha256": "d6154de350b97f1b8b03e0a1114397c88b159b99b15fcea3205760b182b49257",
+      "bytes": 82694002
     },
     "pdfs/allergy.pdf": {
       "sha256": "fb779021789c517eeba11175382468eda1b4cb85709f6e39bf255402080abf32",
@@ -1647,8 +1651,8 @@
       "bytes": 6196149
     },
     "pdfs/obstetrics.pdf": {
-      "sha256": "bef1f374e3dabd657d055ab4f363c3e8784ba89821bae1498dbad1eb100a6e1c",
-      "bytes": 4270342
+      "sha256": "bafdb3bedfc3e61735e57328405d0fb7dc548bfb9d3b8a940944c40144f1bc19",
+      "bytes": 4503515
     },
     "pdfs/oncology.pdf": {
       "sha256": "225aded8d1b775d6e0f74fa225fa6bc5c98a094f57d17c0a0aa4dee553928bd5",
@@ -1710,9 +1714,9 @@
       "sha256": "4a5b7f8ea51207ac8fa83248cd61070876d30f35fe5493466c2f3d4d1f567e23",
       "bytes": 305265
     },
-    "previews/obstetrics-20261203-update3.png": {
-      "sha256": "a145e066b46eb4b00cc84e122c8ab7420c215e4d86090f6bc2f52e65714790d6",
-      "bytes": 328686
+    "previews/obstetrics-20261203-update4.png": {
+      "sha256": "a2ddd0e768e985165e68ca80d939f33055f539f348982a13db788b7a4d3597b6",
+      "bytes": 315503
     },
     "previews/oncology-20261119.png": {
       "sha256": "55d671bd4009b3dbddf915d21dd6c182a89b883d773119efda2111d9e1a8389d",
@@ -1739,7 +1743,7 @@
       "bytes": 224937
     },
     "print/index.html": {
-      "sha256": "cf667c8a1d5adb74e5623d33f3a937e3f479bbfee83c15999f5c04f1a9109921",
+      "sha256": "7facf3e7139af54d0a779e14e71cdaaa3b45b2cbcbbbc1d2be2af8897a04e631",
       "bytes": 1486
     },
     "print/print.css": {
@@ -1787,8 +1791,8 @@
       "bytes": 27988
     },
     "read/obstetrics.html": {
-      "sha256": "cf8cfa08b1902ceb76311df9954e63afcd7235a1badd809464802e608b0e046b",
-      "bytes": 37370
+      "sha256": "b6f256b3b52cb88ec1a3f7e84fe0a69fd4a7e02c496c289505cb259496314a54",
+      "bytes": 37714
     },
     "read/oncology.html": {
       "sha256": "7813c9e402fbd9d16e1cf629dfa48c40eba31df43ba984c974dbfb13ff20810b",
@@ -1827,8 +1831,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "7cfd6c6a531d37244c9f7e07eaa961d3477bc05c3aa9f26b8f1702e179687d0d",
-      "bytes": 294738
+      "sha256": "abadaea859674345a4b7c6def03e170b65b5dc90b0ad15755c7551d839b48957",
+      "bytes": 294373
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
@@ -1851,15 +1855,15 @@
       "bytes": 2040
     },
     "typing/corpus.json": {
-      "sha256": "ab367c4d32dcb2bf6aaf1c54dc343a236fcadc625e4cfa537c2be2896e332a18",
-      "bytes": 247481
+      "sha256": "6f1980c753fd62545a20366dc03ca78195a0dc1446bc3db94070de3359884913",
+      "bytes": 247116
     },
     "typing/fonts.css": {
       "sha256": "e8050bb41d00c6e5d38078feecc864c2504c93cc0de1016d973fa36cbb13b25c",
       "bytes": 2441
     },
     "typing/index.html": {
-      "sha256": "72d566e9a0bb07bf058a91298acdc339061be7eca24624e51e8a1e21e51988f9",
+      "sha256": "73e4e41c9ac90b7ab4acc1ff2f2477ed07d71cda1cf31c485d4026c938e3c697",
       "bytes": 7089
     },
     "typing/typing.css": {
@@ -1867,7 +1871,7 @@
       "bytes": 9133
     },
     "typing/typing.js": {
-      "sha256": "c415680d259030adbcfe95a236a21b4e654440323438b1b891ef9417a23927ae",
+      "sha256": "f9812dc261ca97ae6071d9fd2e9b807e6e04c8c99b057232219dcc5064e203bf",
       "bytes": 11349
     },
     "unlock.css": {
