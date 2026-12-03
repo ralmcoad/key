@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "b2ae5b849b4c2d9dcdf817fddccff4c28ac8b7dcde16948bbab0f109a050ca86",
+  "release": "2d30a6a66e7700ffdce68700ea30ac940a86f8e890662896719bd00f0bec1e7f",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1627,15 +1627,15 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "75c59947715a0960235c7cc610880dea9c47b07d219a05644b1c50fa9e9f7025",
-      "bytes": 13286
+      "sha256": "4b1f85f66073e4f274c48c7aa7b2e34bb56fe8bbafb45c0bb4fc4fbb2a2fa339",
+      "bytes": 13289
     },
     "favicon.svg": {
       "sha256": "4ed4656c4b514036fafb7bd9d174ff9da6b9edc0490a29fe571a0045ef3122a3",
       "bytes": 331
     },
     "index.html": {
-      "sha256": "507775f27348c489bea6a1703836d5ac140df4873c6dd837a6cc332471ef0ea0",
+      "sha256": "d3c598673614c84399f6f9fe9dbfcc44734963aad0df8f70bad29e66f7111aa9",
       "bytes": 5722
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1647,8 +1647,8 @@
       "bytes": 51190384
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "9e3cd1113e0286d9a2d588e9b45fc3650f47d7a4fdf6bd2285b6d495e4e1cf2e",
-      "bytes": 87425980
+      "sha256": "a56b714b054ca466df9fd46dc9b51bc10f6193b8536f76f4870cc29ba0b6d3fe",
+      "bytes": 87426717
     },
     "pdfs/allergy.pdf": {
       "sha256": "fb779021789c517eeba11175382468eda1b4cb85709f6e39bf255402080abf32",
@@ -1667,8 +1667,8 @@
       "bytes": 16495909
     },
     "pdfs/gynecology.pdf": {
-      "sha256": "46718cc9c464931c56df9cfbb854f5b422a06b41f740423875e53cb61f40dce8",
-      "bytes": 21095361
+      "sha256": "4b146efbe68ef5e7eddd20f3a1d263305947f4970d6eaafae6556997e07fdedd",
+      "bytes": 21097867
     },
     "pdfs/hematology.pdf": {
       "sha256": "47d8e92abdb4a6f0a549bb93cc3d7a796fcbcfce3d87aeeb297cde58286278b7",
@@ -1730,9 +1730,9 @@
       "sha256": "b0ab401413bc1d3e391f852d611c40736db5dc03ebc7d37c4856586d527403c5",
       "bytes": 303638
     },
-    "previews/gynecology-20261203-update5.png": {
-      "sha256": "5b98ebff47a50a2c1ab641727cd2b0f147ffc3fea17d6ac106bc6d88432a9e20",
-      "bytes": 283025
+    "previews/gynecology-four-pages-20261203.png": {
+      "sha256": "db2b3d539e364b368f84022ead8bfda456a3de5828955dbb06f397ac8e101b42",
+      "bytes": 283005
     },
     "previews/hematology-20261203.png": {
       "sha256": "027bcfad19d3617993e870993d21460328883b6c850d3338d8670767a67facc8",
@@ -1779,7 +1779,7 @@
       "bytes": 224937
     },
     "print/index.html": {
-      "sha256": "27f7187cabec8f92752ccee76c4cbed9dd83d547f32cd132562b80b8575be5ae",
+      "sha256": "388989d71188432a3b3c780b38b3891a6144fc86edc66a35e68581e7a121fbdd",
       "bytes": 1486
     },
     "print/print.css": {
@@ -1807,8 +1807,8 @@
       "bytes": 68639
     },
     "read/gynecology.html": {
-      "sha256": "b2b77b31d84b2677d94e4a2bbe8db039b23fd42736eda8109b85ccb51fa70293",
-      "bytes": 69704
+      "sha256": "2426a6d3776fac33727e7a2e39b20af74025e4e94956f0b48918b32ce658f6bc",
+      "bytes": 70287
     },
     "read/hematology.html": {
       "sha256": "9bda78e470149a18f8933f2431f0a050daa17aff32d665de022f399f76d51f67",
@@ -1867,7 +1867,7 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "d422dd54acab4741b2378263c49a4dfb63a595d6825fdbc88cab08ec19e31ad6",
+      "sha256": "3e758c6c58ae9142d73d9c1e4052edf441c1fbf37ed0bc67b3f3169313a96388",
       "bytes": 294949
     },
     "search/search.css": {
