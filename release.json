@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "b6392763c64163dfe807ad90df81d05954d29f7e4307127a5f9b770bd72e0154",
+  "release": "74ad365aa8df280c15d2562a34a120744a819073246e4ea39a99dfdc30cb3118",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -11,8 +11,8 @@
       "bytes": 3514
     },
     "annotations.js": {
-      "sha256": "f8cf9d1ea634232e13adbe45004fe323a28bcd5e4f5bca75dfdf6b014b5a80fa",
-      "bytes": 15864
+      "sha256": "e9ef40d5cead0ed7d23df956a5010d53a9920af497ac890da7440d172f968928",
+      "bytes": 16104
     },
     "app.js": {
       "sha256": "6354864505b66888dc496513427767df69ff512eed73810e07222c6639ddb90f",
@@ -1759,68 +1759,68 @@
       "bytes": 9747
     },
     "read/allergy.html": {
-      "sha256": "5999beebba918561f343d6588ade0161b9422acab7cda16ede2e02c31472fa2a",
-      "bytes": 15953
+      "sha256": "753824fe9199675922ca9c7be77a27625c475545baa886581989a28be90be9bf",
+      "bytes": 15957
     },
     "read/cardiology.html": {
-      "sha256": "ffadeb18e598bef6c948ea9c8f8cebfc102715c5521387a2995e4be85e151108",
-      "bytes": 71386
+      "sha256": "47a058c5cd84f77725bb7467f5cc948177f5a03581fdf0821d7a6817ec2784e4",
+      "bytes": 71390
     },
     "read/endocrine.html": {
-      "sha256": "02785489a9ab816cd516f0e111d8f0a88744568dd4d5436a122bdee0a6861c92",
-      "bytes": 63897
+      "sha256": "17a209982bca4fa8c9f44f0faa9c353f215628fbc3e7a21297fe4a648fca0c7d",
+      "bytes": 63901
     },
     "read/gastrointestinal.html": {
-      "sha256": "7cf5a64bcb6113efc6ac2296aabdb8c759c8a8a6e69a235c2add6087e22236ea",
-      "bytes": 68635
+      "sha256": "4fcce203e7f3adeb4c79d60b988c5287f4717a7a63e488108dca9f14aad643f1",
+      "bytes": 68639
     },
     "read/gynecology.html": {
-      "sha256": "ddd5897bebb6e08381c4fbbb0dd8c777e1d6817f9b6125233799c315489425a1",
-      "bytes": 67254
+      "sha256": "0dbf4b68f1567e49a6e953cb8b35acc4c992be2eca7ed82edff9049f8e3cfb0c",
+      "bytes": 67258
     },
     "read/hematology.html": {
-      "sha256": "c7931307ea6dcc6bc66be60e5f2d950ee41b305fca2a69c04118c0189dde0a49",
-      "bytes": 31308
+      "sha256": "9bda78e470149a18f8933f2431f0a050daa17aff32d665de022f399f76d51f67",
+      "bytes": 31312
     },
     "read/hepatobiliary.html": {
-      "sha256": "779bfbdd93c6e009e6789b87efda3dccee591c834ef3d5a5f5cefda2d3389b92",
-      "bytes": 35996
+      "sha256": "8d50e7ca3e03e01d796c3d2b6b8bbcc1627b9865d95bb1399a3b5d58a98c4fd0",
+      "bytes": 36000
     },
     "read/infectious.html": {
-      "sha256": "a0f49752f2ca4eed3e1995f2c90c806308476ef2a59ff8bfa00c1f7d6414319e",
-      "bytes": 32255
+      "sha256": "37d494dc420189f82a12e407dbf91a1b9cb7361c3f87e9b77619fa04514f984f",
+      "bytes": 32259
     },
     "read/neonatology.html": {
-      "sha256": "97b68e3b34ea7e668d988147c8a81476e6e3e10216ce4f53abb0a06a34670c3f",
-      "bytes": 27988
+      "sha256": "965da094d0542b771c60df74bf51992ea7b552936c714bb4bdf41a8b818209d9",
+      "bytes": 27992
     },
     "read/obstetrics.html": {
-      "sha256": "b6f256b3b52cb88ec1a3f7e84fe0a69fd4a7e02c496c289505cb259496314a54",
-      "bytes": 37714
+      "sha256": "2bc4cd909143c0a41e2739f51a003666fb3222a04c49d9c24f8d8d1e9b151d82",
+      "bytes": 37718
     },
     "read/oncology.html": {
-      "sha256": "7813c9e402fbd9d16e1cf629dfa48c40eba31df43ba984c974dbfb13ff20810b",
-      "bytes": 10861
+      "sha256": "18dbb758c19f12740e30eea2bc52ae9905dd1f0aafc0a9e66f15462d6d903321",
+      "bytes": 10865
     },
     "read/pediatrics.html": {
-      "sha256": "6df44bec5efe954bfaf07a5f72a3dae6933767ceb01016ade16066bf506a612a",
-      "bytes": 85896
+      "sha256": "ef3531f130349f3b6e8d9b82cfcb5ef7fb8586d9ff77f380179d39b00d020ef2",
+      "bytes": 85900
     },
     "read/renal.html": {
-      "sha256": "fb69bbee25fe4ecb23f1f1dec1841b556afd37088c3b29dfe266c6dad3ae04c1",
-      "bytes": 91574
+      "sha256": "c91359d794becc236d65414e4f194f781f2673d839ea0e19b5bff78e0f38770c",
+      "bytes": 91578
     },
     "read/respiratory.html": {
-      "sha256": "6fb09db5d1ee4f899fff0de0a9b6000d1127ace3bea8f2c1a23ff8a7aab0d14b",
-      "bytes": 135564
+      "sha256": "fe280163c58ed02c4d01d4d6c8ff6a8a527083f01ada6890eed18c5ddfb4076a",
+      "bytes": 135568
     },
     "read/rheumatology.html": {
-      "sha256": "bc969196bead8f4abba7e60ef54fbc5844afde597af2a462c3b19904805e95dd",
-      "bytes": 15841
+      "sha256": "1cd276691a51518ebccdd5f06b440133ff3d09776832bcb42d233150fbe98743",
+      "bytes": 15845
     },
     "read/surgery-trauma.html": {
-      "sha256": "805a4767d4c4fb988920a479dfa97289171c28e067ab16f78a7231528749952a",
-      "bytes": 32868
+      "sha256": "484a7fd0e540283c154516136bba547b1e3523461e707d593e7de35cc98104f2",
+      "bytes": 32872
     },
     "reader.css": {
       "sha256": "8fe17290527facc53dd6455c647e857499e8231d2d0b7b39a10664ce5c189236",

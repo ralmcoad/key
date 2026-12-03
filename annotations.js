@@ -53,7 +53,7 @@
 
   const controls=document.createElement('div');
   controls.className='annotation-controls';
-  controls.innerHTML='<div class="annotation-actions"><button type="button" id="mask-mode" aria-pressed="true" title="켜면 가리개를 표시하고 드래그로 추가할 수 있습니다. 끄면 본문이 보이며 인쇄에도 그대로 반영됩니다.">가리기 켜짐</button><button type="button" id="mask-delete" disabled title="선택한 가리개 삭제 (Delete / Ctrl+X)">삭제</button><button type="button" id="mask-undo" disabled title="내 작업 되돌리기 (Ctrl+Z)">↶ 되돌리기</button><button type="button" id="mask-redo" disabled title="내 작업 다시 실행 (Ctrl+Shift+Z)">↷ 다시 실행</button></div><p class="annotation-help">함께 편집 · 드래그로 가리기 · Delete/Ctrl+X 삭제 · Ctrl+Z 되돌리기</p><span class="annotation-status" role="status" aria-live="polite"></span>';
+  controls.innerHTML='<div class="annotation-actions"><button type="button" id="mask-mode" aria-pressed="true" aria-keyshortcuts="F" title="가리기 켜기/끄기 (F). 켜면 가리개를 표시하고 드래그로 추가할 수 있습니다. 끄면 본문이 보이며 인쇄에도 그대로 반영됩니다.">가리기 켜짐</button><button type="button" id="mask-delete" disabled title="선택한 가리개 삭제 (Delete / Ctrl+X)">삭제</button><button type="button" id="mask-undo" disabled title="내 작업 되돌리기 (Ctrl+Z)">↶ 되돌리기</button><button type="button" id="mask-redo" disabled title="내 작업 다시 실행 (Ctrl+Shift+Z)">↷ 다시 실행</button></div><p class="annotation-help">함께 편집 · 드래그로 가리기 · Delete/Ctrl+X 삭제 · Ctrl+Z 되돌리기</p><span class="annotation-status" role="status" aria-live="polite"></span>';
   toolbar.append(controls);
   const mode=controls.querySelector('#mask-mode');
   const remove=controls.querySelector('#mask-delete');
@@ -219,7 +219,9 @@
   document.addEventListener('pointercancel',()=>{dragStarted=false;});
   document.addEventListener('keydown',event=>{
     if(event.defaultPrevented || event.isComposing || event.altKey || event.target.closest('input,textarea,select,[contenteditable],dialog[open]'))return;
-    if((event.ctrlKey||event.metaKey) && event.key.toLowerCase()==='z') {
+    if(!event.ctrlKey && !event.metaKey && !event.shiftKey && (event.code==='KeyF' || event.key.toLowerCase()==='f')) {
+      event.preventDefault();if(!event.repeat)mode.click();
+    } else if((event.ctrlKey||event.metaKey) && event.key.toLowerCase()==='z') {
       event.preventDefault();travel(!event.shiftKey);
     } else if((event.ctrlKey||event.metaKey) && event.key.toLowerCase()==='y') {
       event.preventDefault();travel(false);
