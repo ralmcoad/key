@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "06c87b0ae79c889f9df44ce937b39961142b979878fb3c75f52229a280e0af75",
+  "release": "b2ae5b849b4c2d9dcdf817fddccff4c28ac8b7dcde16948bbab0f109a050ca86",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1647,7 +1647,7 @@
       "bytes": 51190384
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "1775ca994c1bd5fa5b9e183a9f272da2c4dc84246cf2b2c8af49495e1f1cb33b",
+      "sha256": "9e3cd1113e0286d9a2d588e9b45fc3650f47d7a4fdf6bd2285b6d495e4e1cf2e",
       "bytes": 87425980
     },
     "pdfs/allergy.pdf": {
@@ -1667,7 +1667,7 @@
       "bytes": 16495909
     },
     "pdfs/gynecology.pdf": {
-      "sha256": "2af5da2b1f696c0f87e69740db9b3ea943fddb6e0bf0a4fab65d40d4a005814a",
+      "sha256": "46718cc9c464931c56df9cfbb854f5b422a06b41f740423875e53cb61f40dce8",
       "bytes": 21095361
     },
     "pdfs/hematology.pdf": {
@@ -1807,7 +1807,7 @@
       "bytes": 68639
     },
     "read/gynecology.html": {
-      "sha256": "c4e240547587b336f2041130aa02651220ccd3a52e64f71a4511d43d04ad48f4",
+      "sha256": "b2b77b31d84b2677d94e4a2bbe8db039b23fd42736eda8109b85ccb51fa70293",
       "bytes": 69704
     },
     "read/hematology.html": {
