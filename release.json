@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "cff20848ed2daa69059e027b85be32796d9cdc973a02d13498711f6cf10df8e9",
+  "release": "2f4c5c640974dce690ab45c4bbe6b243e68a968c33691db8784db9ade343709b",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1727,8 +1727,8 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "7ff147928e6863c5c2e3c011b434624e6f7b166230a099af342c055b8835e486",
-      "bytes": 5722
+      "sha256": "ceb1a81419ac818b3b432141c22588582aead89562d349c86a29b4f3f2e28d74",
+      "bytes": 5724
     },
     "key-messages-internal-medicine-2.zip": {
       "sha256": "ff3e4bad47549e25b9fbcbf52da73009a4e9e86444f528e615023cdd64b60c68",
