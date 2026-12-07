@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "a60d59448d6092c4b1388fbc95f736655ae8a9845085810c34068bb36160ada1",
+  "release": "8a1df56805a61057a8e309434028d3e1f1c2fa399278eb606a44c8e9134b912b",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1767,7 +1767,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "e6cda4f9c8689295b4822372edabc79045844e4156f13f3583b7633f38ba3780",
+      "sha256": "c432bfffa3a3332df57ffe82e31964befab7463f86c06ebac7c418bf9cafa1ae",
       "bytes": 13895
     },
     "favicon.svg": {
@@ -1775,7 +1775,7 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "cd0db77a099c23e79900d2b191a0ff5324ea7a0db0a8bae648e31c691e34624d",
+      "sha256": "33e418c0a09756b2ae71e087564f9eb0ad2766b928cc4bd17bf02b93960c737b",
       "bytes": 5724
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1787,8 +1787,8 @@
       "bytes": 59059618
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "00f04fbafefa8f12676c9a4a39725938856d9fd447ea74aecf40314e4809622a",
-      "bytes": 96137479
+      "sha256": "96d4a4fe7e87a7f5b55806beaf500528d75f08911dc3c8681b42cf164dec8025",
+      "bytes": 96137316
     },
     "pdfs/allergy.pdf": {
       "sha256": "5d3efa7a3b22b21687dbe4eb2f8d8178f93ae6eaa6bb256e8bf3d3430774ac24",
@@ -1835,8 +1835,8 @@
       "bytes": 54165
     },
     "pdfs/pediatrics.pdf": {
-      "sha256": "84583ba0116a03a57333fd2b54c8a604003a0bf8091baea851d8aa6859d2e166",
-      "bytes": 47017895
+      "sha256": "63392c54d7d2c224751725f6d97cbc997ff7b41c1c005f518de02d7071a78613",
+      "bytes": 47017669
     },
     "pdfs/renal.pdf": {
       "sha256": "c20bf3d9d8620570fcc8574138ee1600d0c3f57d498a0c221ce1f2e6920b4c61",
@@ -1919,7 +1919,7 @@
       "bytes": 307949
     },
     "print/index.html": {
-      "sha256": "1f528475be3a8efcc5f72083831c1fd70ffb59c008f1fbbe972daacd80205acd",
+      "sha256": "7a19d472eef0d605ee3ee7ee98ea29d765efd803da60b95fa0e832058d505b8e",
       "bytes": 1497
     },
     "print/print.css": {
@@ -1975,8 +1975,8 @@
       "bytes": 11262
     },
     "read/pediatrics.html": {
-      "sha256": "20c658f8503657f5354432a34a30dc768491b2f5ebccf92e010d821833dd32f9",
-      "bytes": 92203
+      "sha256": "aaa8cf81feca4ed2fd62ee69b6d27f55e2db91d179b06b2fbd6a7db36d7fb635",
+      "bytes": 94127
     },
     "read/renal.html": {
       "sha256": "122f6a6230f30d81a36abefb83739821a37da4c13aedfe8c329f87cb7fe22422",
@@ -2007,8 +2007,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "a58ad47e433764b8c79fe4d7af07adf980ea1313bc512a952d94732fb6e89736",
-      "bytes": 313534
+      "sha256": "8dc26bff416e754a75347144967509968efb049c79143d973c1078580fff54e6",
+      "bytes": 313545
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
@@ -2031,15 +2031,15 @@
       "bytes": 2040
     },
     "typing/corpus.json": {
-      "sha256": "f6ffc0c683fd0c5afc5b4d28753582b712cf9c532ba00fb98675800cefe3a234",
-      "bytes": 261885
+      "sha256": "854f1e3160e35a002f1292ef82b0ffb9ae669712da494b1acc1bd50e2ee0c56e",
+      "bytes": 261896
     },
     "typing/fonts.css": {
       "sha256": "2800eab385a0242a639d77850cd4985d04fd919318fcd1b8069cde6742824f87",
       "bytes": 2454
     },
     "typing/index.html": {
-      "sha256": "5d21ea01cbd55e3f202ba96aa1cf36c10e90820b8f3456ef9de8222d110ff077",
+      "sha256": "0ef74f28cad54e86c02eb5c3c9d5e96609d3103a1d9f4b3a631642a50861728d",
       "bytes": 7089
     },
     "typing/typing.css": {
@@ -2047,7 +2047,7 @@
       "bytes": 9133
     },
     "typing/typing.js": {
-      "sha256": "74f7bb2eb63ab5d37e3d02f32e8dd2b6c3c4ab8d4a7e050a782eb5680d2f25f2",
+      "sha256": "82bbb5ab114330a6c0a951346f252a6a58244e8ab97fdfe25ecdc551899b2b01",
       "bytes": 11349
     },
     "unlock.css": {
