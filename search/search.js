@@ -32,7 +32,7 @@
   if(typeof document==='undefined')return;
   const base=new URL('../',document.currentScript.src),reader=document.querySelector('.reader-top'),home=document.querySelector('.site-header');
   if(!reader&&!home)return;
-  const button=document.createElement('button');button.type='button';button.id='global-search';button.className='km-search-open';button.textContent='전체검색';button.title='전체 과목의 본문 검색 (Ctrl+Shift+F)';button.setAttribute('aria-haspopup','dialog');
+  const button=document.createElement('button');button.type='button';button.id='global-search';button.className='km-search-open';button.textContent='전체검색';button.title='전체 과목의 본문 검색 (Ctrl+F)';button.setAttribute('aria-haspopup','dialog');button.setAttribute('aria-keyshortcuts','Control+f Meta+f');
   if(reader)reader.insertBefore(button,document.querySelector('#print-document'));
   else home.insertBefore(button,home.querySelector('.text-link'));
   const dialog=document.createElement('dialog');dialog.className='km-search-dialog';dialog.id='km-search-dialog';dialog.setAttribute('aria-labelledby','km-search-title');
@@ -86,7 +86,11 @@
   dialog.querySelector('form').addEventListener('submit',event=>{event.preventDefault();run();});
   more.addEventListener('click',()=>{limit+=60;showResults();});retry.addEventListener('click',()=>void load());
   dialog.addEventListener('keydown',event=>{if(event.key==='Escape'&&!event.isComposing){event.preventDefault();dialog.close();}});
-  document.addEventListener('keydown',event=>{if(!event.isComposing&&!event.altKey&&(event.ctrlKey||event.metaKey)&&event.shiftKey&&event.key.toLowerCase()==='f'){event.preventDefault();open();}});
+  document.addEventListener('keydown',event=>{
+    if(!event.isComposing&&!event.altKey&&(event.ctrlKey||event.metaKey)&&(event.code==='KeyF'||event.key.toLowerCase()==='f')){
+      event.preventDefault();open();
+    }
+  });
 
   // Native highlight ranges leave the document text/DOM and shared-mask anchors intact.
   const query=(new URLSearchParams(location.search).get('find')||'').slice(0,120);input.value=query.slice(0,120);
