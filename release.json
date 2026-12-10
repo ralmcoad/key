@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "b1ef3b138f1c4f924b08a17bd1cb4bf1e19731af48fdb6eafb81087ad74fa97d",
+  "release": "6a194ab10f0890623452ccebb1573d4efc239fb14b16e9bc59b257184a425f55",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1911,7 +1911,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "4cf9360c5acd00554413f4955ca2e95f386e5f63bf16b3fec4bd2f6e85b9e9f5",
+      "sha256": "f60b522012edc9a538279524acc827d351e78a462a2dd35323186fb881b063ad",
       "bytes": 14102
     },
     "favicon.svg": {
@@ -1919,12 +1919,12 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "8b8fd43ff35ca9ff12ab9b616d2f3e65ee4cba30260803b0b654fbaabf5f2022",
+      "sha256": "7ae1bdab79e994b28c3b505ca18b0d4159cdb74bca89f48364405102fc02e0c7",
       "bytes": 5631
     },
     "key-messages-internal-medicine-2.zip": {
-      "sha256": "02084b73560701cb639e2a3ba30d9d01c23d7c009616355ccf0a33c407ad8057",
-      "bytes": 65630142
+      "sha256": "3dea7814be9692c5c45c1be148ff227aff05bf6fde08b48bdadb611c6d18b17c",
+      "bytes": 65630144
     },
     "key-messages-internal-medicine.zip": {
       "sha256": "1e51d7243c08ec1b9a3bf0190db7a0eb5b4ec8d009c30c8356e0028ee96d6883",
@@ -1955,8 +1955,8 @@
       "bytes": 30238094
     },
     "pdfs/hematology.pdf": {
-      "sha256": "fe0011665a74fede9fdfa0062e82c846871aca09a4f5ab00a47a1c41c2ed8761",
-      "bytes": 12032351
+      "sha256": "8002059199c7ef490308bb784cf0c7d927e87bf6c82532a31c6c219a5b3265dc",
+      "bytes": 12032354
     },
     "pdfs/hepatobiliary.pdf": {
       "sha256": "5aabb409db0aaf03001f2534f2bdae318007b54d4c749703e8a021b9abdccbb7",
@@ -2063,7 +2063,7 @@
       "bytes": 331110
     },
     "print/index.html": {
-      "sha256": "6aea19a71ca7ade4fe62080d46117781e3cfad80b8ded9346bbd644d490b7ee0",
+      "sha256": "3834cc202e048c33ba3e920186e03606e1d2af35dec957cc0ac9da308c208236",
       "bytes": 1497
     },
     "print/print.css": {
@@ -2095,8 +2095,8 @@
       "bytes": 79676
     },
     "read/hematology.html": {
-      "sha256": "a705cf591ad4e7d41ccff2becb2895b661e6c32945607900506b26f25fb76ccd",
-      "bytes": 32288
+      "sha256": "705a90a7535f5994b0f28eea382307c500b8af398eaf4cacd2240e261d8b9426",
+      "bytes": 32286
     },
     "read/hepatobiliary.html": {
       "sha256": "09d257284456c93b0f561852de06a832f7d7b8c648cf77f46a5c67c67065c527",
@@ -2151,8 +2151,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "bea68f4623991cf5c5cca61823e110aac8603bc0151c17234277b92a7b84a3c4",
-      "bytes": 323945
+      "sha256": "13dab072f8159cf499368357e1286bcd84f7082556d7c3e1cf7bc7958a26638c",
+      "bytes": 323943
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
