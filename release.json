@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "6a194ab10f0890623452ccebb1573d4efc239fb14b16e9bc59b257184a425f55",
+  "release": "9ac79dde044bf29d7f7d2790ddd420bcbc06b501d51cd47d5ba728b3ad11ded8",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1911,15 +1911,15 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "f60b522012edc9a538279524acc827d351e78a462a2dd35323186fb881b063ad",
-      "bytes": 14102
+      "sha256": "8f116a3cb687590f4f801181667664a7895705c708d10472d5f90d55a3ecef61",
+      "bytes": 14101
     },
     "favicon.svg": {
       "sha256": "4ed4656c4b514036fafb7bd9d174ff9da6b9edc0490a29fe571a0045ef3122a3",
       "bytes": 331
     },
     "index.html": {
-      "sha256": "7ae1bdab79e994b28c3b505ca18b0d4159cdb74bca89f48364405102fc02e0c7",
+      "sha256": "161d2787cba829d4e4c714c9f393683ef46e5e9ff9d608994202d39c2a859496",
       "bytes": 5631
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1931,8 +1931,8 @@
       "bytes": 59866860
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "b9ddbf891e51bbf8c42e2d18e4a5518317cb5b74e7dec724538404c1df009a0e",
-      "bytes": 103553971
+      "sha256": "454d5b4b32c4c2530218af5f559c678720dfe3161bfb156ad373cb7d340ca189",
+      "bytes": 103552845
     },
     "pdfs/allergy.pdf": {
       "sha256": "3d4eb76c21f6c3ba66e85d5c42baef2a50f16312961388d6e902ccea8f10221a",
@@ -1971,8 +1971,8 @@
       "bytes": 6964063
     },
     "pdfs/obstetrics.pdf": {
-      "sha256": "59885acdb769d7816d4071f10371f8f9166aff32108e0901cc66020562aeccb3",
-      "bytes": 4746526
+      "sha256": "25e96b71d4ef6c5d563a3946b12c816447c3b15e4dea4da7a426266992120b23",
+      "bytes": 4744964
     },
     "pdfs/oncology.pdf": {
       "sha256": "a1aa69391bd0e398914345f72cab874dd1da90c1f4f9e919ac920d27113f78a6",
@@ -2034,9 +2034,9 @@
       "sha256": "6f4cf13d143e66e49f58f8d9e76c0eea15e898e9012c38b1a520adb00a490ec8",
       "bytes": 330167
     },
-    "previews/obstetrics-sync-20261211.png": {
-      "sha256": "addc9626b6870e853e97455726f37fc03ed3e733d2cdde5553f6e333ee353e5f",
-      "bytes": 309322
+    "previews/obstetrics-25e96b71d4ef.png": {
+      "sha256": "d54b04d600f77df336f8874a45bbed469c2aa300f792555ab15db69afe1a4d97",
+      "bytes": 300657
     },
     "previews/oncology-sync-20261211.png": {
       "sha256": "1f1513994bdf20775cfb7fda0dbbd3384092d3229c85e12b14e1a11901d0e47a",
@@ -2063,7 +2063,7 @@
       "bytes": 331110
     },
     "print/index.html": {
-      "sha256": "3834cc202e048c33ba3e920186e03606e1d2af35dec957cc0ac9da308c208236",
+      "sha256": "0876a8ddd5c6f5464fc34507a952fea83e899b57116d7df7227301c9281c4619",
       "bytes": 1497
     },
     "print/print.css": {
@@ -2111,8 +2111,8 @@
       "bytes": 29988
     },
     "read/obstetrics.html": {
-      "sha256": "bd4b9bc227a9b8cf65851f3971138bbe4c9861ba20ed396c83860e6cda1a9ea2",
-      "bytes": 48585
+      "sha256": "b24cec0c798d01b16d595f9791bb58edcba8514f44d99c2d2ce97c1867bbe620",
+      "bytes": 49280
     },
     "read/oncology.html": {
       "sha256": "0cbbd69460039e8f1b7f56e57091940ba190cd6f894005f524dff136628e7f3e",
@@ -2151,7 +2151,7 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "13dab072f8159cf499368357e1286bcd84f7082556d7c3e1cf7bc7958a26638c",
+      "sha256": "fd07fc669ce45a40ea4921bc3f5cfef6f6fee98a59dd24570aea5bf78dd6b373",
       "bytes": 323943
     },
     "search/search.css": {
