@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "dc2466195eef77fa30dcaf3a06b91d7a1aa06c92abf7e01204cb74869d3ed928",
+  "release": "2d69136d46e0511596a9a6dda332a487228720c21a82c859c84df07c7f2f951c",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1907,7 +1907,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "9beb681789748e93cf116f38fe73026ce603be8c35f84040fb561406517aaa67",
+      "sha256": "f1dae3f350b39e3439bc8dd7a0e1ab34b8d55a9a246263f24d2419540983b9de",
       "bytes": 14102
     },
     "favicon.svg": {
@@ -1915,12 +1915,12 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "893bf79e1374d210ece288f30cba3eabbd6497477bd38e39315fd0505ef74c8d",
+      "sha256": "a35a1e79721f6072a24ba1ba845cbe740632b575f9b006ca4b388cfb5495ff6b",
       "bytes": 5631
     },
     "key-messages-internal-medicine-2.zip": {
-      "sha256": "548233e49f92a112412793137fe48bf70351a77e7b6566acd0aa9d2355193254",
-      "bytes": 64329524
+      "sha256": "1448ac13383cfac3ae39288b0f54a0e35dbb59821c94b8d637ce1863d54c00d7",
+      "bytes": 64329229
     },
     "key-messages-internal-medicine.zip": {
       "sha256": "98cd4c1151141c55f5d89223d34d9efe0934e38f596df32b9771ececaf711316",
@@ -1983,8 +1983,8 @@
       "bytes": 3129944
     },
     "pdfs/respiratory.pdf": {
-      "sha256": "471d3248d2fbf397a2eb9219fb09e5627f30c72af0309232f8ae05f30d6ef5ad",
-      "bytes": 38567709
+      "sha256": "66695811ee261604ab8f6542635f165b4dd981660768ece30881a598df5f68c1",
+      "bytes": 38567492
     },
     "pdfs/rheumatology.pdf": {
       "sha256": "adb1b133a0fca735c788fbd4a234957c20c3afcf1e0dc3cea43cd1b9d49a68e4",
@@ -2059,7 +2059,7 @@
       "bytes": 331110
     },
     "print/index.html": {
-      "sha256": "6499e1556ab4a7fff78baf434ac6c86f6f2647d0df0bdd29daea0781db24eb35",
+      "sha256": "c81acad7f616d6e8cf4dfd1f080de1492215ae832e25362a9399347762b7aecd",
       "bytes": 1497
     },
     "print/print.css": {
@@ -2123,8 +2123,8 @@
       "bytes": 136435
     },
     "read/respiratory.html": {
-      "sha256": "c4ebea053a2b678ce01baf6bdf6235a07c64d44884ce14d645630fc5a39b0e88",
-      "bytes": 138112
+      "sha256": "6210961429272b15292e39352881d7bb5c7d7b69c59afbc0c289937869c1d66b",
+      "bytes": 138094
     },
     "read/rheumatology.html": {
       "sha256": "eb4ae36637d2907c9b8228490bd1df9d53fdd988e4e5b84268332f2533f20641",
@@ -2147,7 +2147,7 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "5d254501fc09ae49f3613e8cae18f70126cb868fb4fd7c34d87ab4e5800d6bd8",
+      "sha256": "591c4dcd93c080d45cbdfa6ba1bcc407c646719045eefa4c1a4799c8888fa889",
       "bytes": 324094
     },
     "search/search.css": {
