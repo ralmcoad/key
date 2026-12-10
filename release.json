@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "3be236e4bc52406dd42eb0e0c77bef946786e3516439749cfff4a248c4fc9455",
+  "release": "42c4e2e58cc968ad3f091b15a496896ef86a4944ee61f4b3db20022c5e1f1c2a",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -15,8 +15,8 @@
       "bytes": 17245
     },
     "app.js": {
-      "sha256": "6354864505b66888dc496513427767df69ff512eed73810e07222c6639ddb90f",
-      "bytes": 4142
+      "sha256": "24d1c6f0bcd10db61d93012dead17b08bf9420446879df9a9b3143b44139c617",
+      "bytes": 4024
     },
     "assets/fonts/hcr-batang-01bb7b708e27.woff2": {
       "sha256": "01bb7b708e2733cc75deae57db138155d6db8c2f89b4b1ae73c628d5f2f51506",
@@ -1915,8 +1915,8 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "af958f673c39718161ddb745493fc2c58e7600a35ea1efde42c32a2c12befaa8",
-      "bytes": 5724
+      "sha256": "c387c7ca2ab1d9eafb1236e69a4863d5f715d6826abcb0df86660aa24d9b5331",
+      "bytes": 5631
     },
     "key-messages-internal-medicine-2.zip": {
       "sha256": "77e221977e2b34bc54bedf3b46b2ca7d22dd3b6e47535c8dcb3b80603d99e193",
@@ -2165,30 +2165,6 @@
     "style.css": {
       "sha256": "ee64a9ecc3eb63c282167a47e671c0d54931b94f0e4538db7adf92362c36f198",
       "bytes": 8914
-    },
-    "typing/core.mjs": {
-      "sha256": "a87e3fc7a6582e60abb2b01ab66b8621d8026e610986ca6d6caab92c45a57fd8",
-      "bytes": 2040
-    },
-    "typing/corpus.json": {
-      "sha256": "253dfa8a2fbf6c1dc9eaf37f7c3c38a7a706e2c1b7fd984bc846691224c443b4",
-      "bytes": 270281
-    },
-    "typing/fonts.css": {
-      "sha256": "ef15cac8b66fb1a7c132d0005b08cb512b67948760f6b7c82c63f9b4f92c2de6",
-      "bytes": 2454
-    },
-    "typing/index.html": {
-      "sha256": "f846497958c412432ba1165c7532e174485d6c5c07e90f72dc4e695ef7e13664",
-      "bytes": 7089
-    },
-    "typing/typing.css": {
-      "sha256": "5ecb6d6b28f2fac7ac03e7aad8e3b5ba01cf04f24ae108ee33d96a2213d38d81",
-      "bytes": 9133
-    },
-    "typing/typing.js": {
-      "sha256": "5d0725dc02debb75fcfd8d8ef48beb1034eefa7dbae1481bb09f456f5baa8a36",
-      "bytes": 11349
     },
     "unlock.css": {
       "sha256": "7d52db6c53bc12afed4b8452d1da2efff22f7ddae67b4a5c7ab2df92aa4df6cc",
