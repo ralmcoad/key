@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "497ee66c891f0c21c20749a5cd81421654b5bfc3760f9ab82bbf0c084748b1c6",
+  "release": "3be236e4bc52406dd42eb0e0c77bef946786e3516439749cfff4a248c4fc9455",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1907,7 +1907,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "dc34113a8b28a5fd8d9e0dfc6c299f29e7e3d30fcefc06a36bb7f0c19e0f3c8f",
+      "sha256": "744f74337253e0562eebd288b849250d799924117c8fc492db4f437779e64da9",
       "bytes": 14102
     },
     "favicon.svg": {
@@ -1915,7 +1915,7 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "655dff1f864464f9fc2fbd8f97246b932c1a333a4dba848238f158f4a377e62f",
+      "sha256": "af958f673c39718161ddb745493fc2c58e7600a35ea1efde42c32a2c12befaa8",
       "bytes": 5724
     },
     "key-messages-internal-medicine-2.zip": {
@@ -1923,8 +1923,8 @@
       "bytes": 64329672
     },
     "key-messages-internal-medicine.zip": {
-      "sha256": "4bf6255d0f5b97d77e23308ffb9fa754c5fdce6ae7ca2e24a461a6333efa7f3c",
-      "bytes": 59866670
+      "sha256": "98cd4c1151141c55f5d89223d34d9efe0934e38f596df32b9771ececaf711316",
+      "bytes": 59866457
     },
     "key-messages-surgery-obgyn.zip": {
       "sha256": "cfb5616124ede95ed5a4748a07274afcc73079d378ef15abf3e679de89e51db4",
@@ -1943,8 +1943,8 @@
       "bytes": 8938744
     },
     "pdfs/gastrointestinal.pdf": {
-      "sha256": "26428091c286a433794d3283bcad7b1a62c60f9d006150e5cd0b9919fc43a786",
-      "bytes": 21115626
+      "sha256": "b6d88bb1984ff393dffafa9fdb9d59c4da33cedd1e72614ba160097d3b5102df",
+      "bytes": 21115921
     },
     "pdfs/gynecology.pdf": {
       "sha256": "10e74f3b835f4cfb9e632a3699b3b659eb4f03b3462410e81140dd49ccaf3fa0",
@@ -2059,7 +2059,7 @@
       "bytes": 331110
     },
     "print/index.html": {
-      "sha256": "9313becde7dd75731134cb6455ee0c1c689361f24490963d10f6183f139e5fbf",
+      "sha256": "9801cdff51cdf6dd77b7ef97e0251c4daefc01476b7e449f13cfec3317344594",
       "bytes": 1497
     },
     "print/print.css": {
@@ -2083,8 +2083,8 @@
       "bytes": 66277
     },
     "read/gastrointestinal.html": {
-      "sha256": "83302b4b719335afb50f60fd289362fca615c20cf45096b8b28564a7f4808389",
-      "bytes": 79856
+      "sha256": "1857c129f7857d1193689b3012216e278edcb8fd110db14a43de2e0ee7f80e51",
+      "bytes": 79973
     },
     "read/gynecology.html": {
       "sha256": "42840f923dd5b8e6d5bc4c98bf7f283a491303fdaeb4f95287a134592e311a66",
@@ -2147,8 +2147,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "8bb8e8bce4fa40c76a0e8f9d565251a66f91ea631a2a19c76b60fb6428b55c1e",
-      "bytes": 324162
+      "sha256": "6156ea5ea5ade4cbb2336da7e9759a090421d3ef9584041ad9d2bf07e8fd8e5d",
+      "bytes": 324094
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
