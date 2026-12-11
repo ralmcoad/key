@@ -126,6 +126,7 @@
     const sections=[...document.querySelectorAll('.section')];
     return sections.find(s=>s.dataset.note===part.note && s.querySelector('.section-title')?.textContent===part.title)
       || sections.find(s=>s.dataset.note===part.note && s.textContent.includes(part.quote))
+      || sections.find(s=>s.dataset.previousNote===part.note && s.textContent.includes(part.quote))
       || sections.find(s=>s.querySelector('.section-title')?.textContent===part.title);
   }
   function render() {
