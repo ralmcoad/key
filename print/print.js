@@ -45,7 +45,7 @@
     const layer=doc.createElement('div');layer.className='mask-layer';layer.setAttribute('aria-hidden','true');page.append(layer);
     const sections=[...page.querySelectorAll('.section')],cache=new Map();
     for(const item of snapshots.get(slug)||[])for(const part of item.parts){
-      const section=sections.find(s=>s.dataset.note===part.note&&s.querySelector('.section-title')?.textContent===part.title)
+      const section=sections.find(s=>s.dataset.note===part.note&&s.querySelector('.section-title')?.textContent===part.title && s.textContent.includes(part.quote))
         ||sections.find(s=>s.dataset.note===part.note&&s.textContent.includes(part.quote))
         ||sections.find(s=>s.dataset.previousNote===part.note&&s.textContent.includes(part.quote))
         ||sections.find(s=>s.querySelector('.section-title')?.textContent===part.title);
