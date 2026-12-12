@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "7d176675599e6c882f7f781094639382a67375745d615d9a3ce961ef2ec10edb",
+  "release": "4b3a0851a851473f05ccd824005f6dda7c77e643dd239f634372ca7f95232540",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -26,10 +26,6 @@
       "sha256": "058ac3b42719cd6fb321310543346cd17baa4d621259f07c045c49a1d9827835",
       "bytes": 40604
     },
-    "assets/fonts/hcr-batang-0d3f06a1cd63.woff2": {
-      "sha256": "0d3f06a1cd633901acbf2f94ce56a6b239d90fc662aba2a7e7b9a6ca26427d5d",
-      "bytes": 41928
-    },
     "assets/fonts/hcr-batang-1ade9a8cf0ee.woff2": {
       "sha256": "1ade9a8cf0eec85620d177315ef50cdf26b7d1faede208c17f361e9e776279c5",
       "bytes": 37552
@@ -42,6 +38,10 @@
       "sha256": "30f6450ec1991b6dcca0d37c430992c9149e467f9cf7a9c92dba414bf8cab1ab",
       "bytes": 45844
     },
+    "assets/fonts/hcr-batang-3e8bde09c647.woff2": {
+      "sha256": "3e8bde09c647346c9b9e6ca5d328307b5cdefb19f4a70c77b5abfb2aa91094a3",
+      "bytes": 37312
+    },
     "assets/fonts/hcr-batang-45bab468df69.woff2": {
       "sha256": "45bab468df69126a726ded8f9c51cb9cb2484f2e24a0a819e8b78cb5ddb05c15",
       "bytes": 39048
@@ -50,25 +50,33 @@
       "sha256": "5158339438c7c0e2a3446821bfb55059a32d9c38120d57c16e51a933849560e4",
       "bytes": 41672
     },
+    "assets/fonts/hcr-batang-5902681f1b1b.woff2": {
+      "sha256": "5902681f1b1bbbe830b7818638108ad91d82d82cac90ecacfb8c8e1b310c10f1",
+      "bytes": 50472
+    },
+    "assets/fonts/hcr-batang-6864b7a7eb4b.woff2": {
+      "sha256": "6864b7a7eb4b6db225bbddbb9e2fa90e1991a3658f8033cc3913d03bf4f50184",
+      "bytes": 42860
+    },
     "assets/fonts/hcr-batang-6e13a2f23e04.woff2": {
       "sha256": "6e13a2f23e04f30c444ae90cfcbac72d292779bcedb1c5a3fa54cab01883907c",
       "bytes": 28804
     },
-    "assets/fonts/hcr-batang-84a0d56dd25e.woff2": {
-      "sha256": "84a0d56dd25e17a9e0852755a8d578d152990830e2763beecd270d426cec1b57",
-      "bytes": 37316
+    "assets/fonts/hcr-batang-81d416a5dafa.woff2": {
+      "sha256": "81d416a5dafaeca0befe1e019c94efc768b82f6fdc8eff25b8f08e67b0be59df",
+      "bytes": 42112
     },
     "assets/fonts/hcr-batang-9c15fe08700d.woff2": {
       "sha256": "9c15fe08700db7d46aa4a768ea71fb7c87fdda1ac1d69349447e722bf123bdc2",
       "bytes": 44492
     },
-    "assets/fonts/hcr-batang-adfe9644c397.woff2": {
-      "sha256": "adfe9644c397a3953330de1b65d8570f57b34fec7e68561a581b2f94813c0a63",
-      "bytes": 46572
+    "assets/fonts/hcr-batang-be3761adae35.woff2": {
+      "sha256": "be3761adae35927768f662dfa5b3951733a56e9ef9c2ed91d8f576b8deef670d",
+      "bytes": 46684
     },
-    "assets/fonts/hcr-batang-b4d84605f0a4.woff2": {
-      "sha256": "b4d84605f0a42e3daae7005ef69e26b92494592e9b346ba77ca9bb25e5ce8fe0",
-      "bytes": 50432
+    "assets/fonts/hcr-batang-bold-0785791e7924.woff2": {
+      "sha256": "0785791e7924a27dcdf7d06475744eaa59a8cb9b959fb636ddbc8a01c41c836b",
+      "bytes": 38408
     },
     "assets/fonts/hcr-batang-bold-09e965706cf7.woff2": {
       "sha256": "09e965706cf7b6053b63c1c0ed30941fc95e168fd6ab30785b06b5390533b0c9",
@@ -78,21 +86,17 @@
       "sha256": "3faca2885e2eafc4248a7c72984d4df75bac5cbfb368ed3df599c8cc2cf69112",
       "bytes": 27128
     },
-    "assets/fonts/hcr-batang-bold-63cc3fb3b34c.woff2": {
-      "sha256": "63cc3fb3b34c258c7cf63becc5087f52043500a84ece90edd80a958899492cfb",
-      "bytes": 38192
-    },
     "assets/fonts/hcr-batang-bold-6b65085a64f6.woff2": {
       "sha256": "6b65085a64f625eda1ddd23278369381fff4b2878d6dac05959df9a183eedb72",
       "bytes": 33908
     },
-    "assets/fonts/hcr-batang-bold-77c7495227e0.woff2": {
-      "sha256": "77c7495227e0014dbe44f5585aeee4862271ac6a064f257f277a53c5b82daab9",
-      "bytes": 34184
+    "assets/fonts/hcr-batang-bold-8ebff89b7324.woff2": {
+      "sha256": "8ebff89b7324cba8a5d3f2502acb49cb477753ae9b5ec1b4bc31daf1bcaba7ec",
+      "bytes": 43008
     },
-    "assets/fonts/hcr-batang-bold-a7aa7ed9b736.woff2": {
-      "sha256": "a7aa7ed9b736ea35047cf8e3f2af0c45e4a1806d7cc2f05a9937856817ab4dbf",
-      "bytes": 38500
+    "assets/fonts/hcr-batang-bold-9df47674b96e.woff2": {
+      "sha256": "9df47674b96e9642a8563d88dd6069ee5722034b7621569d37acfbf55f88ffc5",
+      "bytes": 45104
     },
     "assets/fonts/hcr-batang-bold-afa152ada705.woff2": {
       "sha256": "afa152ada705e60ad705d4420dd09e71c0e0efe7d1e76a0a956c0703f574ce1c",
@@ -102,13 +106,13 @@
       "sha256": "b55e92ead5198af3c29fc1df50943ce0bf5f1d6b5076e206cd2a35bc29f7ce75",
       "bytes": 41416
     },
+    "assets/fonts/hcr-batang-bold-c53e426f807b.woff2": {
+      "sha256": "c53e426f807b81724ec359e6e08cd383f873b29d22ca1c77c1e70f9d050b1ffa",
+      "bytes": 45408
+    },
     "assets/fonts/hcr-batang-bold-c658dfeef221.woff2": {
       "sha256": "c658dfeef22107e805e1592b14e4e52e3832a26e406ca9def5f69a7f4d4ef8cd",
       "bytes": 26956
-    },
-    "assets/fonts/hcr-batang-bold-c917f2c37626.woff2": {
-      "sha256": "c917f2c37626bef4ad3c6936074c07da6ec1fb61c3aa3655a28130ff9c37b309",
-      "bytes": 45280
     },
     "assets/fonts/hcr-batang-bold-d86ec81f88af.woff2": {
       "sha256": "d86ec81f88afcfc0a0a97de2a4fbdfda5e183ac790b276020c0225dd855a80ba",
@@ -118,17 +122,17 @@
       "sha256": "de36f9798e7828a9dbb968f8b1cbb2e0bc8d13ed8ed1c88d4bfa39323037e8d8",
       "bytes": 18244
     },
+    "assets/fonts/hcr-batang-bold-ec80f38d21db.woff2": {
+      "sha256": "ec80f38d21db4ecad0a68520eeca7ad80fd644bddc8ae17b9d621d765c5e55c5",
+      "bytes": 38580
+    },
     "assets/fonts/hcr-batang-bold-f44abf8e317b.woff2": {
       "sha256": "f44abf8e317b214ad32d03e049737874028ea342762fe6f280ea59f185b9639c",
       "bytes": 35940
     },
-    "assets/fonts/hcr-batang-bold-fd6d2c3847fc.woff2": {
-      "sha256": "fd6d2c3847fc622d0e30ec97084e93270758fa612b538021417bfa4eecc6bc9e",
-      "bytes": 42836
-    },
-    "assets/fonts/hcr-batang-bold-fdd079ce149b.woff2": {
-      "sha256": "fdd079ce149b6ba5b243e68370d9f68988a312167e758e038ae3224b0ba3c863",
-      "bytes": 45064
+    "assets/fonts/hcr-batang-bold-f8067cfd2176.woff2": {
+      "sha256": "f8067cfd21762c932e3a72d1b7009b401c7d469afa3bf2ec9daaf081f2a8650a",
+      "bytes": 34276
     },
     "assets/fonts/hcr-batang-bold-ffca74478890.woff2": {
       "sha256": "ffca7447889051d7d8db56746f1857ad7f15e4c81b586bfcd007d3b21f36478e",
@@ -138,13 +142,9 @@
       "sha256": "c28631f6e23a35e1bbe4aa47da539874a617efdccfbd780f553e1b264fe5445a",
       "bytes": 37060
     },
-    "assets/fonts/hcr-batang-e0aec2ee0f08.woff2": {
-      "sha256": "e0aec2ee0f084a911c9eb0a47acbe72d05b6ab3c33e90be2aa2988807b5f0002",
-      "bytes": 42776
-    },
-    "assets/fonts/hcr-batang-ed293a8b1782.woff2": {
-      "sha256": "ed293a8b1782600ff5842adaad0da956be871abee6e8afdf0f33e9583bf79d02",
-      "bytes": 49520
+    "assets/fonts/hcr-batang-f4da90ceea06.woff2": {
+      "sha256": "f4da90ceea06d83fa3ed3e52aec82a476bb891374709310e89865bdaff643f90",
+      "bytes": 49556
     },
     "assets/images/0123dbcac5869d287b19.png": {
       "sha256": "0123dbcac5869d287b19e3a01823c8a80e1c2603bcc4d7b40c55df4f563a2206",
@@ -838,6 +838,10 @@
       "sha256": "676d19ba1a7db931e555d6ac368e307ecc9d32786dae1830d609cf094ca0ed2b",
       "bytes": 437623
     },
+    "assets/images/6940e91e163c87184da2.png": {
+      "sha256": "6940e91e163c87184da21d5f162c0f79987f66732f2da7d30e1f0ce2adf283c6",
+      "bytes": 642170
+    },
     "assets/images/698b6a3c081d7ec6e532.png": {
       "sha256": "698b6a3c081d7ec6e53265ee924754e0d0ba2ba9c23f5725463cc78ad85cdb16",
       "bytes": 680360
@@ -1365,6 +1369,10 @@
     "assets/images/b333171320b15863d2eb.png": {
       "sha256": "b333171320b15863d2ebb766eaafca5ea0782235919d73c34584c9f166dc4ac6",
       "bytes": 1363975
+    },
+    "assets/images/b3c192994410deecfa62.png": {
+      "sha256": "b3c192994410deecfa62f45e70f8bf334af173dc6a4ce070d541188bda727509",
+      "bytes": 74965
     },
     "assets/images/b4eb42539ee57b33eee6.png": {
       "sha256": "b4eb42539ee57b33eee699c7ead6f6d6d5db2073bb7c35bca7538bd91e6567bb",
@@ -1983,7 +1991,7 @@
       "bytes": 668222
     },
     "data.js": {
-      "sha256": "3e9949a9cc558f1ae30bb2fbda02b1d145388329dfc432219d4e8f5f9ce57cb5",
+      "sha256": "4a23792e27bc3865cca0ef594e1a547c7787f344a4fac7495f8fc237b79481b8",
       "bytes": 14385
     },
     "favicon.svg": {
@@ -1991,52 +1999,52 @@
       "bytes": 331
     },
     "index.html": {
-      "sha256": "b09eb57bbf1599c43bee693309b5c186b68910a3380dda1854545a22e3c90067",
+      "sha256": "27d13ceb65b3ece47fe7b4457df653d2ec97e4696af0eac0c2508fdcadb22bc1",
       "bytes": 5684
     },
     "key-messages-internal-medicine-2.zip": {
-      "sha256": "bbae43d7e2b0417a0411c0d78ebf79604720aa8354a7757ffb2070bf81ebf7bd",
-      "bytes": 68010686
+      "sha256": "e0df10604b1fd165c7dd82595ebad3c81189f4a58b9ec4f6381a26bd777e6abe",
+      "bytes": 68062180
     },
     "key-messages-internal-medicine.zip": {
-      "sha256": "d821a9b364a69e13dffa743ade7a0079f4966954759c36acf618852036d871ff",
-      "bytes": 64656883
+      "sha256": "1b3eaa5161f803aead6e58064d4456f8aa1067d99da7ae6e548ed049238dd032",
+      "bytes": 64659196
     },
     "key-messages-pediatrics.zip": {
-      "sha256": "ad91a15dd8cd805893d463c3dcbfd490f12d4128aea44a9eca884724338dacde",
-      "bytes": 57438574
+      "sha256": "d96ccaf76eab8752e845297fc29012b03cc3f9521f9df7182ae182073cbf7b12",
+      "bytes": 58046663
     },
     "key-messages-surgery-obgyn.zip": {
-      "sha256": "2623e79179742208c30bdb18dd224381ec15955b68318942ac6ccf0b96851b1a",
-      "bytes": 51140175
+      "sha256": "645c8ea30353f16fbd47817d4f1fe5a8c782b0fd6730cae71c5a05bbd4d65ac2",
+      "bytes": 51141715
     },
     "pdfs/allergy.pdf": {
       "sha256": "3d4eb76c21f6c3ba66e85d5c42baef2a50f16312961388d6e902ccea8f10221a",
       "bytes": 104840
     },
     "pdfs/cardiology.pdf": {
-      "sha256": "d00776975852dab8c23f68b4c5f9a8a4098237936cabaa0d800d857eed413fff",
-      "bytes": 12054694
+      "sha256": "3c9386b96611d4a7e9e78429194ac6d515a1a22b9108c1458249e65a8f16461f",
+      "bytes": 12057047
     },
     "pdfs/endocrine.pdf": {
-      "sha256": "c77391d4270aa2f96c0b671552afbdd01eaca0c85deb05560b9a885ce711201c",
-      "bytes": 8951554
+      "sha256": "f61f199fcf33bf4462566f0cf5a605516d960be5f81e21d40b1f29f3b7b0af12",
+      "bytes": 8952738
     },
     "pdfs/gastrointestinal.pdf": {
       "sha256": "d417aacc7bd0afba6a10ba462dff634c60523219e5fe6e078143ba5e8dba5596",
       "bytes": 24822630
     },
     "pdfs/gynecology.pdf": {
-      "sha256": "2ee28d2240fc303f23db8f127ad9f5ccda69a4ebf20668733ae1c00f7d43b599",
-      "bytes": 31952145
+      "sha256": "4bbee7fc8cc1cb947ac127e1c179db3ee3ed15391eeb48d589bcce401b3c7a38",
+      "bytes": 31952657
     },
     "pdfs/hematology.pdf": {
-      "sha256": "120fd9848c3fe16a4a4272892dc8f6b25aff9490344e16c155683d54f5a82a77",
-      "bytes": 12034248
+      "sha256": "08c4dd5d559c12ea25d02a2fcd6ab370b0ac04ced32565f8b8e73a601c45f196",
+      "bytes": 12035407
     },
     "pdfs/hepatobiliary.pdf": {
-      "sha256": "41cb699728c14c73cf74c3b2b60dc5130b1c72b94f5981e265c8837c971884ff",
-      "bytes": 16839045
+      "sha256": "14adf5e5164c28bf0ba1c2197d38e334dbd6e6b350ab91cff037ae131ab6c353",
+      "bytes": 16839756
     },
     "pdfs/infectious.pdf": {
       "sha256": "fb85624f9478968316534c00748142053cd5e51856228403887b05e0351826d7",
@@ -2047,32 +2055,32 @@
       "bytes": 9894352
     },
     "pdfs/obstetrics.pdf": {
-      "sha256": "9d0e679183137e450185285bf6a5dc43831e2c4747fe504afc13c95473e86552",
-      "bytes": 4754581
+      "sha256": "952391317774d674c6b28b8f767cb7a0954c61bc7d9b20fe68a9f33e2c4ee188",
+      "bytes": 4756351
     },
     "pdfs/oncology.pdf": {
       "sha256": "10a881db057c7621e2d5753a502675e27e951738f20845bb6b442fcbaf62f53d",
       "bytes": 56609
     },
     "pdfs/pediatrics.pdf": {
-      "sha256": "e4510a4df91246ec1de63a9badc47d73d3377e97cce658b6106d61d67627eb20",
-      "bytes": 47959911
+      "sha256": "88223bb88363abe3f620edaefcfb0109f68e2f4d7ca90c32693c89436850f9ab",
+      "bytes": 48570230
     },
     "pdfs/renal.pdf": {
       "sha256": "3dcd8f677467e9b0ae1c01cbc6a24543503d62da8d7727f8db900e56943e387e",
       "bytes": 3134923
     },
     "pdfs/respiratory.pdf": {
-      "sha256": "95f297c145c8438cdb0ab85eb7f065c37828738954be586ebd8f1edd10640925",
-      "bytes": 39455505
+      "sha256": "bccbdb52346850dbe2e231a7c1b89e15ece7d44ef3d8145064f8bd2caf99a630",
+      "bytes": 39508350
     },
     "pdfs/rheumatology.pdf": {
       "sha256": "042dc957bca7b6f40a20d656844ccd333712f92a80ea8272ca5be850d6e86dc8",
       "bytes": 6046427
     },
     "pdfs/surgery-trauma.pdf": {
-      "sha256": "e08af49fad57766f6b9920300eb193e67b3600187851545c6e83c65967f1c42e",
-      "bytes": 15063486
+      "sha256": "37345df3c2746e3490e30214bd88b00e96349d1446292ca72eb60f8b30698c38",
+      "bytes": 15063653
     },
     "previews/allergy-sync-20261211.png": {
       "sha256": "ba12357d649fea49a9e5643335d6cff00623c7161c3af262ccde0f552831b25a",
@@ -2110,9 +2118,9 @@
       "sha256": "8548f5409498b024cd465b65ba421f87efe78e8e7a2e56081f0c3e66d2c8f666",
       "bytes": 377607
     },
-    "previews/obstetrics-9d0e67918313.png": {
-      "sha256": "93bce90a0690e96220db038af89f6161d0e1a008b151b4468811f0f846b5ac4c",
-      "bytes": 321699
+    "previews/obstetrics-952391317774.png": {
+      "sha256": "d173b46e6f8316a34b68baa6259c21eddf8845efd5079c8ef48bf7e0a56c739b",
+      "bytes": 323401
     },
     "previews/oncology-10a881db057c.png": {
       "sha256": "a202653e28a5328a7e3c8bb713569b004c66e2284dc25e97fe1d0f15b3484d81",
@@ -2139,7 +2147,7 @@
       "bytes": 338267
     },
     "print/index.html": {
-      "sha256": "da4a868495b44cdcbb1057b7347d0be07d0d09d6b5ae3bafc386398526d78ef7",
+      "sha256": "04ef0ee8a516a445da7912ad256b192068f74d7584885b8bc5d6dd65c7c373c0",
       "bytes": 1499
     },
     "print/print.css": {
@@ -2155,28 +2163,28 @@
       "bytes": 17274
     },
     "read/cardiology.html": {
-      "sha256": "3f5010b155ef35cdfd2566ec9a93416e09aeba371401bd71b54748c15c7db4a1",
-      "bytes": 75498
+      "sha256": "51d7b8a23e26a26a0ea1d6b13f4a63610dac793d8f9d4f1eb830e285bfc3a65d",
+      "bytes": 75847
     },
     "read/endocrine.html": {
-      "sha256": "c51adeba783d34c8ac4cdedf26048557bce0c57986cbe3ed1964fa3d7aefde10",
-      "bytes": 69189
+      "sha256": "5f91a957938a0e4a44fd4ac513acb2b7503c3e022f04c3edd73fa1a804d86be3",
+      "bytes": 69358
     },
     "read/gastrointestinal.html": {
       "sha256": "03a60389fe046aacebf6fd3035de8f8c49fa3b4b1fc8079c65e1ea8743189b60",
       "bytes": 86247
     },
     "read/gynecology.html": {
-      "sha256": "54cb7bf9a0e2c116c5eb578fb7e1652a528a21fa3edfcb93b665ec251abb389d",
-      "bytes": 82215
+      "sha256": "1a93af2c61b65c6572ea71382ba3d8ba595a182035ac4368cc89a2b50b9df8e4",
+      "bytes": 82285
     },
     "read/hematology.html": {
-      "sha256": "9047d07f8314b833c84300c93c9f8b906154461eed17619ed720472eabd800fb",
-      "bytes": 32401
+      "sha256": "b69027b7ba56c8c1258f62fd36225e488f57606e84d751468e1084be42123c30",
+      "bytes": 32554
     },
     "read/hepatobiliary.html": {
-      "sha256": "6521130c1d40414caf6a4237acf3df42a135319119c078c56e13eaa3e8278648",
-      "bytes": 49328
+      "sha256": "4e1a1bda237fad4bf868e6a40961d79923b6ee1bd431729873d21daaf6eefd7c",
+      "bytes": 49401
     },
     "read/infectious.html": {
       "sha256": "61dddaf96a5de9ade5ef08df31ca7181a77a70cc02a51ba6b4e6179b157798e5",
@@ -2187,32 +2195,32 @@
       "bytes": 34248
     },
     "read/obstetrics.html": {
-      "sha256": "797c57462e97488effed2ef631f0c65c8013297ac9c991592ed7972014f70146",
-      "bytes": 53237
+      "sha256": "2bf8ea459b0971347a519cb548ecc47d6aa22fb4bf276af0295ba852e814c41e",
+      "bytes": 54059
     },
     "read/oncology.html": {
       "sha256": "d81cf6260ff006579be2f8c7cca397bf0049f4c2a21f48c92294c46f24c4776a",
       "bytes": 11401
     },
     "read/pediatrics.html": {
-      "sha256": "7bf5d2ed84ac78e37de1a09c38381008cd3388b56bd0583bc67bdafc81334e62",
-      "bytes": 95862
+      "sha256": "cc40f26b058be0daef378d052b08cf39a43e9c64b5d8ea7b287f5e3e22b9c886",
+      "bytes": 96451
     },
     "read/renal.html": {
       "sha256": "8022c9ccbac0c58c24999cf3848092fce1af26c7b2136afb5ea83939bbfb659e",
       "bytes": 137318
     },
     "read/respiratory.html": {
-      "sha256": "88884c0de728e4aa39dda8bc073a36897ad1f3ef114cc045c3a98426ca98f726",
-      "bytes": 139033
+      "sha256": "6d8c8320fb1642f14243e23e62ec48534ec49006e045c8f2e0a13e7ae6dcb6be",
+      "bytes": 139544
     },
     "read/rheumatology.html": {
       "sha256": "9438aa0855b587be24d456ee5dea1a48a2cad537189c7e9e57699c0531ed7ecf",
       "bytes": 18998
     },
     "read/surgery-trauma.html": {
-      "sha256": "198eab89c47114050f76258dcbfce3762b55e809dd7230d398d84c3a29f6d3d3",
-      "bytes": 49718
+      "sha256": "f295deca5a9986c96fc54dc55a65d90b8193cd24986cdd4e83af46f3bd0d3223",
+      "bytes": 49772
     },
     "reader.css": {
       "sha256": "a8194d43c07d50adfe677f1182aa3a05628f5a88abeda02e00cfe4a9f5533770",
@@ -2227,8 +2235,8 @@
       "bytes": 28
     },
     "search/index.json": {
-      "sha256": "87fd830c905db7dc01527285e9a7af54ae123df54fb6b4abd68ca865230ca0ec",
-      "bytes": 334031
+      "sha256": "a21939f2525283481c3b0fe351b0aa0099bef4e0b0ffc5154026b36cd6e93d27",
+      "bytes": 335542
     },
     "search/search.css": {
       "sha256": "e4a7848af22449f82f87285cf7b848534049ed18df117fa71275db7f013c79b2",
